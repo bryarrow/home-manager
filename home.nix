@@ -8,6 +8,8 @@
     ./qt-themes.nix
     ./fonts.nix
     ./packages.nix
+    ./jj.nix
+    ./git.nix
   ];
 
   home.username = "berry";
