@@ -24,6 +24,7 @@ in
   home.packages = with pkgs; [
     codex
     dconf-editor
+    deepseek-harness
     ghostty
     glmark2
     google-chrome
