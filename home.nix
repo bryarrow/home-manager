@@ -11,6 +11,7 @@
     ./packages.nix
     ./jj.nix
     ./git.nix
+    ./xdg.nix
   ];
 
   home.username = "berry";
