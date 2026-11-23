@@ -43,5 +43,7 @@ in
     gnomeExtensions.caffeine
     gnomeExtensions.compiz-alike-magic-lamp-effect
     gnomeExtensions.clipboard-indicator
+    gnomeExtensions.launchpad-search
+    gnomeExtensions.dock-window-preview
   ];
 }
