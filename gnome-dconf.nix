@@ -14,8 +14,6 @@
       enable-animations = true;
       font-antialiasing = "rgba";
       font-hinting = "full";
-      font-name = "Source Han Sans 10";
-      icon-theme = "Papirus-Apps";
       clock-format = "12h";
     };
 
@@ -176,13 +174,17 @@
       world-clock = true;
     };
 
-    "org/gnome/shell/extensions/nightthemeswitcher/time" = {
-      manual-schedule = true;
-      nightthemeswitcher-ondemand-keybinding = ["<Shift><Super>t"];
-    };
     "org/gnome/shell/extensions/nightthemeswitcher/color-scheme" = {
       day = "prefer-light";
       night = "prefer-dark";
+    };
+    "org/gnome/shell/extensions/nightthemeswitcher/accent-color" = {
+      day = "pink";
+      night = "pink";
+    };
+    "org/gnome/shell/extensions/nightthemeswitcher/commands" = {
+      enabled = true;
+      sunrise-commands = ["gsettings set org.gnome.desktop.interface color-scheme \"prefer-light\""];
     };
 
     "org/gnome/shell/extensions/chinese-calendar" = {
