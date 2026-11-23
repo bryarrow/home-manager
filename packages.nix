@@ -14,6 +14,8 @@ in
     "vscode"
     "qq"
     "wechat-uos"
+    "corefonts"
+    "lsfg-vk"
   ];
   
   programs.vscode = {
@@ -22,6 +24,7 @@ in
   };
 
   home.packages = with pkgs; [
+    bottles
     codex
     dconf-editor
     deepseek-harness
@@ -31,7 +34,6 @@ in
     gparted
     hm-apps
     hm-sync-dconf
-    hmcl
     mission-center
     opencode
     prismlauncher
