@@ -19,13 +19,16 @@
 应用配置：
 
 ```bash
-home-manager switch --flake path:/home/berry/.config/home-manager#berry
+home-manager switch --impure --flake path:/home/berry/.config/home-manager#berry
 ```
+
+`--impure` 是必需的：`fonts.nix` 和 `flake.nix` 里用到了纯粹求值模式不允许的 `builtins.currentSystem`
+与 `/home/berry/.nix-profile` 绝对路径。首次接管已被手工修改的文件时加 `-b backup`，旧文件会保留为 `*.backup`。
 
 如果系统还没有 `home-manager` 命令，可临时执行：
 
 ```bash
-nix run github:nix-community/home-manager -- switch --flake path:/home/berry/.config/home-manager#berry
+nix run github:nix-community/home-manager -- switch --impure --flake path:/home/berry/.config/home-manager#berry
 ```
 
 同步 GNOME/dconf 设置：
