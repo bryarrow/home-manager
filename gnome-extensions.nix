@@ -45,5 +45,6 @@ in
     gnomeExtensions.clipboard-indicator
     gnomeExtensions.launchpad-search
     gnomeExtensions.dock-window-preview
+    gnomeExtensions.gtk4-desktop-icons-ng-ding
   ];
 }
