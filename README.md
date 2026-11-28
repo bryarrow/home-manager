@@ -7,6 +7,9 @@
 - `packages.nix`：用户级软件包。
 - `rime.nix`：把 `config/ibus_rime.custom.yaml` 部署为 ibus-rime 的外观补丁（预编辑内嵌、显示拼音编码），
   把 `config/default.custom.yaml` 部署为 Rime 全局按键补丁（Ctrl+Space 切换中英文）。改完 switch 后需重新部署 Rime。
+  注意它是在 activation 里**复制**文件，不是 `xdg.configFile` 的符号链接：Rime 只按文件 mtime 判断配置是否变化，
+  而 `/nix/store` 里文件的 mtime 恒为 1970-01-01，用符号链接时 Rime 会认为配置从未改动、点「部署」也不会重编
+  `~/.config/ibus/rime/build/default.yaml`，补丁就一直不生效。
 - `mimeapps.nix`：MIME 默认程序注册表，不绑定某个应用。用 `groups`（web/text/code/image/video/audio/pdf/archive）
   挑类型，用 `registrations` 声明「哪个应用接管哪些类型」：
   `{ app = "mpv.desktop"; default = groups.video; }`。
