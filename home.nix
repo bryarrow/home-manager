@@ -2,16 +2,16 @@
 
 {
   imports = [
-    ./gnome-dconf.nix
-    ./gnome-extensions.nix
-    ./gtk3-themes.nix
-    ./qt-themes.nix
+    ./app-config/gnome/gnome-dconf.nix
+    ./app-config/gnome/gnome-extensions.nix
+    ./app-config/jj.nix
+    ./app-config/git.nix
+    ./app-config/rime/rime.nix
+    ./themes/gtk3-themes.nix
+    ./themes/qt-themes.nix
     ./fonts.nix
-    ./rime.nix
     ./mimeapps.nix
     ./packages.nix
-    ./jj.nix
-    ./git.nix
     ./xdg.nix
   ];
 
