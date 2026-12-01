@@ -17,13 +17,9 @@ in
     "corefonts"
     "lsfg-vk"
   ];
-  
-  programs.vscode = {
-    enable = true;
-    package = pkgs.vscode.fhs;
-  };
 
   home.packages = with pkgs; [
+    vscode.fhs
     bottles
     codex
     dconf-editor
