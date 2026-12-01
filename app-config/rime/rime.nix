@@ -20,7 +20,7 @@ in
   home.activation.rimeConfigs = lib.hm.dag.entryAfter [ "writeBoundary" ] ''
     rime_dir=${lib.escapeShellArg rimeDir}
     $DRY_RUN_CMD rm -f "$rime_dir/default.custom.yaml" "$rime_dir/ibus_rime.custom.yaml"
-    $DRY_RUN_CMD install -D -m 0644 ${./config/default.custom.yaml} "$rime_dir/default.custom.yaml"
-    $DRY_RUN_CMD install -D -m 0644 ${./config/ibus_rime.custom.yaml} "$rime_dir/ibus_rime.custom.yaml"
+    $DRY_RUN_CMD install -D -m 0644 ${./default.custom.yaml} "$rime_dir/default.custom.yaml"
+    $DRY_RUN_CMD install -D -m 0644 ${./ibus_rime.custom.yaml} "$rime_dir/ibus_rime.custom.yaml"
   '';
 }
