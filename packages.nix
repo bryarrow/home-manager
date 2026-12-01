@@ -35,6 +35,7 @@ in
     prismlauncher
     qq
     resources
+    starship
     telegram-desktop
     vkmark
     vscode.fhs
