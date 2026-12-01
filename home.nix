@@ -4,6 +4,8 @@
   imports = [
     ./app-config/gnome/gnome-dconf.nix
     ./app-config/gnome/gnome-extensions.nix
+    ./app-config/nushell/nushell.nix
+    ./app-config/carapace.nix
     ./app-config/rime/rime.nix
     ./themes/gtk3-themes.nix
     ./themes/qt-themes.nix

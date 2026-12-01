@@ -16,7 +16,7 @@ in
   ];
 
   home.packages = with pkgs; [
-    vscode.fhs
+    carapace
     dconf-editor
     deepseek-harness
     ghostty
@@ -31,6 +31,7 @@ in
     resources
     telegram-desktop
     vkmark
+    vscode.fhs
     yazi
   ];
 }
