@@ -29,6 +29,7 @@ in
     mission-center
     prismlauncher
     resources
+    starship
     telegram-desktop
     vkmark
     vscode.fhs
