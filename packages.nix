@@ -19,8 +19,8 @@ in
   ];
 
   home.packages = with pkgs; [
-    vscode.fhs
     bottles
+    carapace
     codex
     dconf-editor
     deepseek-harness
@@ -37,6 +37,7 @@ in
     resources
     telegram-desktop
     vkmark
+    vscode.fhs
     wechat-uos
     yazi
   ];
