@@ -14,13 +14,9 @@ in
     "code"
     "vscode"
   ];
-  
-  programs.vscode = {
-    enable = true;
-    package = pkgs.vscode.fhs;
-  };
 
   home.packages = with pkgs; [
+    vscode.fhs
     dconf-editor
     deepseek-harness
     ghostty
